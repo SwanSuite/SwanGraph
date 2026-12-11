@@ -1,8 +1,25 @@
 # SwanGraph
 
-[Русский](README.ru.md)
-
 SwanGraph provides unweighted `Graph` and `WeightedGraph` types. Either can be directed or undirected. Use any `Hashable` type for a node.
+
+[![Swift 6](https://img.shields.io/badge/Swift-6-F49124.svg)](https://www.swift.org/)
+[![Swift Package Manager](https://img.shields.io/badge/Swift_Package_Manager-compatible-52B1F4.svg)](https://www.swift.org/documentation/package-manager/)
+[![Platforms](https://img.shields.io/badge/platforms-macOS_%7C_iOS_%7C_tvOS_%7C_watchOS-52B1F4.svg)](#requirements)
+![Repository Size](https://img.shields.io/github/repo-size/SwanSuite/SwanGraph?color=lightgray)
+[![GitHub release](https://img.shields.io/github/v/release/SwanSuite/SwanGraph?color=52B1F4)](https://github.com/SwanSuite/SwanGraph/releases)
+
+[![Русский](https://img.shields.io/badge/Language-%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-52B1F4.svg)](README.ru.md)
+
+## Requirements
+
+Swift 6.0 or later.
+
+| Platform | Minimum version |
+| --- | ---: |
+| iOS | 13 |
+| macOS | 10.15 |
+| tvOS | 13 |
+| watchOS | 6 |
 
 ## Installation
 
@@ -54,5 +71,3 @@ func fastestRoute() throws -> (nodes: [String], weight: Double)? {
 ```
 
 Graphs have value semantics. Keep a node's equality and hash stable while it belongs to a graph.
-
-Requires Swift 6, macOS 10.15+, iOS 13+, tvOS 13+, or watchOS 6+.
