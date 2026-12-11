@@ -55,4 +55,4 @@ func fastestRoute() throws -> (nodes: [String], weight: Double)? {
 
 Graphs have value semantics. Keep a node's equality and hash stable while it belongs to a graph.
 
-Requires Swift 6, macOS 13+, iOS 16+, tvOS 16+, or watchOS 9+.
+Requires Swift 6, macOS 10.15+, iOS 13+, tvOS 13+, or watchOS 6+.

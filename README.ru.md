@@ -55,4 +55,4 @@ func fastestRoute() throws -> (nodes: [String], weight: Double)? {
 
 Граф имеет семантику значения. Пока узел находится в графе, его хеш и условия равенства должны оставаться стабильными.
 
-Требования — Swift 6, macOS 13+, iOS 16+, tvOS 16+ или watchOS 9+.
+Требования — Swift 6, macOS 10.15+, iOS 13+, tvOS 13+ или watchOS 6+.
