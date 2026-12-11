@@ -1,10 +1,4 @@
 // swift-tools-version: 6.0
-//
-//  Package.swift
-//  SwanGraph
-//
-//  Copyright © 2026 SwanSuite. Licensed under the MIT License.
-//
 
 import PackageDescription
 
